@@ -1,1 +1,1 @@
-Meeting Notes 1
+[Meeting 1](https://github.com/Spaig/The-Blunder-Games/wiki/Meeting-Notes-1)
